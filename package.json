@@ -1,0 +1,16 @@
+{
+  "name": "tabu-online",
+  "version": "1.0.0",
+  "description": "Türkçe Tabu oyunu - basit online sürüm (WebRTC ses ve Socket.IO için sinyalizasyon).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

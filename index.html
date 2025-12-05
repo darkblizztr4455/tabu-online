@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Türkçe Tabu - Online</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header><h1>Türkçe Tabu - Online</h1></header>
+
+    <section id="lobby" class="card">
+      <label>İsim: <input id="name" placeholder="Adınız" /></label>
+      <label>Oda adı: <input id="room" placeholder="oda1" /></label>
+      <button id="joinBtn">Odaya Katıl</button>
+      <div id="participantsBox"><strong>Katılımcılar:</strong><ul id="participants"></ul></div>
+    </section>
+
+    <section id="game" class="card hidden">
+      <div class="top-row">
+        <div>
+          <div><strong>Kelime (Anlatıcı):</strong></div>
+          <div id="wordBox" class="wordBox">-</div>
+          <div><strong>Yasak Kelimeler:</strong></div>
+          <div id="forbiddenBox" class="forbiddenBox">-</div>
+          <div id="timer">00:30</div>
+          <div class="controls">
+            <button id="startRound">Tur Başlat</button>
+            <button id="correctBtn">Doğru</button>
+            <button id="passBtn">Pas</button>
+            <button id="nextBtn">Sonraki Kelime</button>
+          </div>
+        </div>
+        <div class="right-panel">
+          <div><strong>Skorlar</strong><ul id="scores"></ul></div>
+          <div><strong>Ses:</strong>
+            <button id="toggleMic">Mikrofon Aç/Kapa</button>
+          </div>
+        </div>
+      </div>
+      <div id="log" class="log"></div>
+    </section>
+
+    <footer>Basit prototip — WebRTC ile ses, Socket.IO ile oyun senkronizasyonu.</footer>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>
